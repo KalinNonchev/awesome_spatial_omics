@@ -33,6 +33,8 @@
 * [Museum of Spatial Transcriptomics](https://pachterlab.github.io/LP_2021/index.html)
 * [TCGA virtual spatial transcriptomics atlas](https://huggingface.co/datasets/ratschlab/TCGA_virtual_spatial_transcriptomics_atlas) DeepSpot-M predicted transcriptome-wide ST for TCGA H&E (~28.7k slides / 32 cancer types) [[paper]](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1)
 * [HEST Xenium virtual spatial transcriptomics](https://huggingface.co/datasets/ratschlab/HEST_Xenium_virtual_spatial_transcriptomics) DeepSpot-M predicted transcriptome-wide ST for 59 HEST-1k Xenium samples (~13.3M cells) [[paper]](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1)
+* [KPMP virtual spatial transcriptomics atlas](https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas) DeepSpot-M predicted transcriptome-wide ST for KPMP kidney biopsy H&E (1,534 slides / 476 participants / ~5.46M spots) [[paper]](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
+* [KPMP Xenium virtual spatial transcriptomics](https://huggingface.co/datasets/ratschlab/KPMP_Xenium_virtual_spatial_transcriptomics) DeepSpot-M predicted transcriptome-wide ST for 49 KPMP Xenium kidney sections (~1.64M cells) [[paper]](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
 
 ### Methods
 Generally grouped according to [Rao et al](https://www.nature.com/articles/s41586-021-03634-9), though several current in situ sequencing methods also rely on ex situ sequencing
@@ -69,6 +71,7 @@ Generally grouped according to [Rao et al](https://www.nature.com/articles/s4158
 https://twitter.com/shyam_lab/status/1698170321155850433?s=51&t=sLukUyq0ReWrcwOwgUR_XA
 
 ### Computational Tools
+* **DeepSpot-M (KPMP kidney)** - [paper](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1) - [code](https://github.com/ratschlab/projects2026-kidney-kpmp-analysis): Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs (medRxiv 2026).
 
 * [Sopa](https://github.com/gustaveroussy/sopa)  enables processing and analyses of image-based spatial-omics using a standard data structure and output. We currently support the following technologies: Xenium, MERSCOPE, CosMX, PhenoCycler, MACSIMA, Hyperion. Sopa was designed for generability and low-memory consumption on large images (scales to 1TB+ images).
 * [Monkeybread](https://monkeybread.readthedocs.io/en/latest/notebooks/tutorial.html) A python package developed at Immunitas to do spatial analysis for Merfish data.
